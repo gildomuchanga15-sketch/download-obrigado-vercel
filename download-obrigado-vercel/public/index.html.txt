@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+  <script>
+    // Tenta iniciar o download automático do PDF
+    setTimeout(function() {
+      window.location.href = "https://drive.google.com/uc?export=download&id=1npD7DKbSWoW1v30oVPE7TGtcBrXLctBE";
+    }, 100); // aguarda 0,1s
+
+    // Redireciona para a página de obrigado do Canva após 2 segundos
+    setTimeout(function() {
+      window.location.href = "https://produtividade-essencial.my.canva.site/centalebook";
+    }, 2000);
+  </script>
+</head>
+<body style="font-family: Arial, sans-serif; text-align:center; padding:50px; background:#fafafa;">
+  <h1>🎉 Obrigado!</h1>
+  <p>Seu download está sendo preparado...</p>
+  <p>Se não iniciar automaticamente, clique <a href="https://drive.google.com/uc?export=download&id=1npD7DKbSWoW1v30oVPE7TGtcBrXLctBE" target="_blank">aqui</a>.</p>
+</body>
+</html>
